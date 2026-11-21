@@ -1,0 +1,101 @@
+/* ==========================================================================
+   FORMA — Digital Atelier | Design System Tokens
+   Single Benchmark Anchor: SANTAL (santalarch.com)
+   Warm Limestone Ivory Gallery × Swiss Internationalist Architectural Grid
+   ========================================================================== */
+
+:root {
+  /* Surface & Ink — Warm Limestone Ivory (Default) */
+  --bg: #f3f0ea;
+  --bg-elevated: #ebe6dd;
+  --bg-subtle: rgba(243, 240, 234, 0.84);
+  --bg-veil: rgba(243, 240, 234, 0.72);
+  --ink: #141413;
+  --ink-secondary: #58554f;
+  --ink-muted: #8a857c;
+  --ink-inverse: #f3f0ea;
+
+  /* Architectural Hairlines (Signature SANTAL Datum Rules) */
+  --line: rgba(20, 20, 19, 0.14);
+  --line-strong: rgba(20, 20, 19, 0.34);
+  --line-faint: rgba(20, 20, 19, 0.06);
+
+  /* Single Restrained Architectural Accent — Oxidized Terracotta */
+  --accent: #b84a2e;
+  --accent-soft: rgba(184, 74, 46, 0.12);
+
+  /* Typography Families (No Inter / Roboto / Arial / Fraunces / system-ui) */
+  --font-display: 'Archivo', 'Helvetica Neue', sans-serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  /* Swiss Grid & Spacing System (Base 8px) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --space-16: 128px;
+  --space-20: 160px;
+
+  --margin-x: clamp(20px, 3.4vw, 56px);
+  --gutter: clamp(14px, 1.8vw, 28px);
+  --nav-height: 68px;
+
+  /* Architectural Geometry */
+  --radius-sharp: 0px;
+  --radius-micro: 2px;
+
+  /* Unified Motion Curves */
+  --ease-architectural: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-weight: cubic-bezier(0.76, 0, 0.24, 1);
+  --dur-micro: 240ms;
+  --dur-base: 520ms;
+  --dur-slow: 980ms;
+}
+
+/* Signature SANTAL Polarity Invert Mode — Obsidian Gallery */
+:root[data-surface='obsidian'] {
+  --bg: #111110;
+  --bg-elevated: #1a1917;
+  --bg-subtle: rgba(17, 17, 16, 0.84);
+  --bg-veil: rgba(17, 17, 16, 0.72);
+  --ink: #f1eee7;
+  --ink-secondary: #a49f96;
+  --ink-muted: #6f6b64;
+  --ink-inverse: #111110;
+
+  --line: rgba(241, 238, 231, 0.14);
+  --line-strong: rgba(241, 238, 231, 0.34);
+  --line-faint: rgba(241, 238, 231, 0.06);
+
+  --accent: #d46346;
+  --accent-soft: rgba(212, 99, 70, 0.16);
+}
+
+/* Accent Variants (Accessible via Tweaks Panel — Harmonized Architectural Palette) */
+:root[data-accent='slate'] {
+  --accent: #31536b;
+  --accent-soft: rgba(49, 83, 107, 0.13);
+}
+:root[data-surface='obsidian'][data-accent='slate'] {
+  --accent: #6c96b4;
+  --accent-soft: rgba(108, 150, 180, 0.16);
+}
+
+:root[data-accent='ochre'] {
+  --accent: #9d6f2a;
+  --accent-soft: rgba(157, 111, 42, 0.13);
+}
+:root[data-surface='obsidian'][data-accent='ochre'] {
+  --accent: #caa057;
+  --accent-soft: rgba(202, 160, 87, 0.16);
+}
+
+:root[data-accent='monochrome'] {
+  --accent: var(--ink);
+  --accent-soft: var(--line);
+}
