@@ -1,0 +1,60 @@
+name: 🐛 Bug 报告
+description: 报告 FORMA — Digital Atelier 中的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量提供完整信息，方便我们定位问题（本项目为纯前端 React/Three.js 站点，浏览器环境信息尤为重要）。
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述遇到的问题
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请列出复现该问题的具体步骤
+      placeholder: |
+        1. 打开首页
+        2. 滚动到第 X 章节
+        3. 发现 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器类型与版本
+      placeholder: 例如 Chrome 131 / Safari 18 / Firefox 132
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      placeholder: 例如 macOS 15 / Windows 11 / iOS 18
+    validations:
+      required: false
+  - type: input
+    id: node_version
+    attributes:
+      label: Node.js 版本（如为本地开发问题，而非线上站点问题）
+      placeholder: 例如 v20.11.0
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他信息（截图/录屏/控制台报错等）
+    validations:
+      required: false
